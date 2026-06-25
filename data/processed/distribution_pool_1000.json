@@ -1,0 +1,247 @@
+{
+  "group_label": [
+    [
+      "Higher-education professional new-town segment",
+      129,
+      12.9
+    ],
+    [
+      "Public-rental practical Kowloon urban segment",
+      123,
+      12.3
+    ],
+    [
+      "Older and one-person new-town segment",
+      104,
+      10.4
+    ],
+    [
+      "Youth and early-stage new-town segment 2",
+      97,
+      9.7
+    ],
+    [
+      "Public-rental practical new-town segment",
+      96,
+      9.6
+    ],
+    [
+      "Older and one-person Kowloon urban segment",
+      84,
+      8.4
+    ],
+    [
+      "Non-Chinese and multilingual new-town segment",
+      83,
+      8.3
+    ],
+    [
+      "Youth and early-stage new-town segment",
+      71,
+      7.1
+    ],
+    [
+      "Family-household new-town segment",
+      70,
+      7.0
+    ],
+    [
+      "Public-rental practical new-town segment 2",
+      54,
+      5.4
+    ],
+    [
+      "Higher-income private-market Hong Kong Island urban segment",
+      50,
+      5.0
+    ],
+    [
+      "Non-Chinese and multilingual Hong Kong Island urban segment",
+      39,
+      3.9
+    ]
+  ],
+  "district": [
+    [
+      "Kwun Tong",
+      93,
+      9.3
+    ],
+    [
+      "Sha Tin",
+      85,
+      8.5
+    ],
+    [
+      "Tuen Mun",
+      84,
+      8.4
+    ],
+    [
+      "Sai Kung",
+      78,
+      7.8
+    ],
+    [
+      "Yuen Long",
+      75,
+      7.5
+    ],
+    [
+      "Kwai Tsing",
+      70,
+      7.0
+    ],
+    [
+      "Eastern",
+      67,
+      6.7
+    ],
+    [
+      "Sham Shui Po",
+      58,
+      5.8
+    ],
+    [
+      "Kowloon City",
+      55,
+      5.5
+    ],
+    [
+      "Yau Tsim Mong",
+      46,
+      4.6
+    ],
+    [
+      "Tai Po",
+      44,
+      4.4
+    ],
+    [
+      "North",
+      42,
+      4.2
+    ],
+    [
+      "Wong Tai Sin",
+      41,
+      4.1
+    ],
+    [
+      "Southern",
+      39,
+      3.9
+    ],
+    [
+      "Tsuen Wan",
+      36,
+      3.6
+    ],
+    [
+      "Central and Western",
+      33,
+      3.3
+    ],
+    [
+      "Islands",
+      27,
+      2.7
+    ],
+    [
+      "Wan Chai",
+      27,
+      2.7
+    ]
+  ],
+  "age_group": [
+    [
+      "45-64",
+      342,
+      34.2
+    ],
+    [
+      "25-44",
+      266,
+      26.6
+    ],
+    [
+      "65+",
+      206,
+      20.6
+    ],
+    [
+      "<15",
+      110,
+      11.0
+    ],
+    [
+      "15-24",
+      76,
+      7.6
+    ]
+  ],
+  "housing_type": [
+    [
+      "Private permanent housing",
+      496,
+      49.6
+    ],
+    [
+      "Public rental housing",
+      318,
+      31.8
+    ],
+    [
+      "Subsidised home ownership housing",
+      164,
+      16.4
+    ],
+    [
+      "Non-domestic housing",
+      14,
+      1.4
+    ],
+    [
+      "Temporary housing",
+      8,
+      0.8
+    ]
+  ],
+  "income_level": [
+    [
+      "HK$60,000 and over",
+      180,
+      18.0
+    ],
+    [
+      "HK$10,000-19,999",
+      164,
+      16.4
+    ],
+    [
+      "HK$40,000-59,999",
+      159,
+      15.9
+    ],
+    [
+      "HK$20,000-29,999",
+      157,
+      15.7
+    ],
+    [
+      "HK$30,000-39,999",
+      118,
+      11.8
+    ],
+    [
+      "Under HK$6,000",
+      116,
+      11.6
+    ],
+    [
+      "HK$6,000-9,999",
+      106,
+      10.6
+    ]
+  ]
+}

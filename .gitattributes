@@ -1,0 +1,5 @@
+# Generated datasets and source snapshots
+hk_personas_*.csv linguist-generated=true
+hk_personas_*.jsonl linguist-generated=true
+data/raw/* linguist-generated=true
+data/processed/* linguist-generated=true

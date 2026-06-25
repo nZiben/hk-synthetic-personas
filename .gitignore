@@ -1,0 +1,23 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local survey outputs
+survey_prompts.jsonl
+survey_summary.csv
+survey_results*.jsonl
+campaign.txt
+question.txt
