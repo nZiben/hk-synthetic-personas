@@ -50,3 +50,21 @@ python3 run_persona_survey.py --personas hk_personas_100.jsonl --campaign campai
 ```
 
 The dry-run mode writes prompt payloads without calling any model API.
+
+## Citation
+
+If you use this dataset, please cite:
+
+```bibtex
+@dataset{volkov_2026_hk_synthetic_personas,
+  author    = {Volkov, Sergey},
+  title     = {HK Synthetic Personas: Census-Grounded Synthetic Personas for Hong Kong},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0},
+  doi       = {10.5281/zenodo.20922880},
+  url       = {https://doi.org/10.5281/zenodo.20922880}
+}
+```
+
+For exact reproducibility, please also mention the dataset version used.

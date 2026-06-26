@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "HK Synthetic Personas: Census-Grounded Synthetic Personas for Hong Kong"
+type: dataset
+authors:
+  - family-names: "Volkov"
+    given-names: "Sergey"
+    orcid: "https://orcid.org/0000-0001-9379-6543"
+year: 2026
+doi: "10.5281/zenodo.20922880"
+url: "https://doi.org/10.5281/zenodo.20922880"
+license: "CC-BY-4.0"
